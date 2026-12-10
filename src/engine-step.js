@@ -7,7 +7,7 @@
 import { appendFileSync } from "node:fs";
 import { split as shlexSplit } from "shlex";
 import { LlmError, createAssistantMessage, createToolResultMessage, fileHandleText, textOnlyImageText } from "@deepseek-ai/dsh-llm";
-import { appendPluginRecord, pluginRecordOf } from "@deepseek-ai/dsh-session";
+import { appendPluginRecord, pluginRecordOf } from "@deepseek-ai/dsh-session-store";
 import { createHarnessSession } from "./harness.js";
 import { EngineStreamAttempt } from "./stream-attempt.js";
 import { engineRoute, defined } from "./route.js";
